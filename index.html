@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Sheila Bolos | Confeitaria Artesanal</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ22F496j5l3kR3S3oWS_1MkUMg-27o6dv30g&s">
+    <link rel="shortcut icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ22F496j5l3kR3S3oWS_1MkUMg-27o6dv30g&s">
+    <!-- Fontes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #F5EFE6;  /* tom creme suave e acolhedor */
+            color: #4A3B32;
+        }
+
+        h1, h2, h3, .logo h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* Hero - tom suave */
+        .hero {
+            background: linear-gradient(105deg, #EBE0D4, #E2D4C6);
+            border-radius: 0 0 56px 56px;
+            padding: 30px 0 20px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        /* Logo centralizada */
+        .logo-central {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .logo-central h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #B47C5E, #D49C7A);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+        }
+        .logo-central p {
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            color: #9B7B64;
+            font-weight: 500;
+            margin-top: 4px;
+        }
+
+        /* Grid de Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+            margin: 50px 0 60px;
+        }
+        .card-sheila {
+            background: #FFFFFF;
+            border-radius: 48px;
+            padding: 36px 28px;
+            text-align: center;
+            box-shadow: 0 12px 28px rgba(90, 60, 40, 0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            border: 1px solid #EEDCCE;
+        }
+        .card-sheila:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px rgba(90, 60, 40, 0.12);
+            border-color: #DDBFA8;
+        }
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .card-sheila h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #8B5E48;
+            font-family: 'Playfair Display', serif;
+        }
+        .card-sheila p {
+            color: #7A6252;
+            font-weight: 400;
+            line-height: 1.5;
+        }
+        .card-badge {
+            display: inline-block;
+            background: #F3EAE2;
+            padding: 6px 18px;
+            border-radius: 60px;
+            font-size: 0.8rem;
+            margin-top: 20px;
+            font-weight: 600;
+            color: #A57256;
+        }
+
+        /* Botão WhatsApp */
+        .whatsapp-footer {
+            text-align: center;
+            margin: 30px 0 60px;
+        }
+        .btn-whatsapp-footer {
+            background: #8FBC8F;  /* verde sálvia suave e confortável */
+            color: white;
+            padding: 16px 40px;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            transition: 0.2s;
+            box-shadow: 0 6px 14px rgba(143, 188, 143, 0.25);
+            font-family: 'Poppins', sans-serif;
+        }
+        .btn-whatsapp-footer:hover {
+            background: #7BA87B;
+            transform: scale(1.02);
+            box-shadow: 0 10px 20px rgba(143, 188, 143, 0.35);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 32px;
+            color: #A1846E;
+            font-size: 0.8rem;
+            border-top: 1px solid #E2D0C0;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 760px) {
+            .cards-grid {
+                gap: 25px;
+            }
+            .btn-whatsapp-footer {
+                padding: 12px 28px;
+                font-size: 1rem;
+            }
+            .logo-central h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Hero vazio -->
+<div class="hero">
+    <div class="container">
+        <!-- sem conteúdo -->
+    </div>
+</div>
+
+<div class="container">
+    <!-- Logo centralizada -->
+    <div class="logo-central">
+        <h2>Sheila Bolos Confeitaria</h2>
+        <p>ARTESANAL · SABOR · AFETO</p>
+    </div>
+
+    <!-- Cards -->
+    <div class="cards-grid">
+        <div class="card-sheila" data-page="valores-bolos">
+            <div class="card-icon">🍰</div>
+            <h3>Valores Bolos 2026</h3>
+            <p>Consulte preços por fatias: de 20 a 55 fatias.</p>
+            <span class="card-badge">Clique para detalhes →</span>
+        </div>
+
+        <div class="card-sheila" data-page="massa-cobertura">
+            <div class="card-icon">🎂</div>
+            <h3>Massa e Cobertura</h3>
+            <p>Massa branca ou chocolate + cobertura chantininho.</p>
+            <span class="card-badge">Clique para detalhes →</span>
+        </div>
+
+        <div class="card-sheila" data-page="recheios-tradicionais">
+            <div class="card-icon">❤️</div>
+            <h3>Recheios Tradicionais</h3>
+            <p>Sem adicional: Ninho, Doce de Leite, Chocolate, Beijinho, Amendoim, Brigadeiro Branco.</p>
+            <span class="card-badge">Clique para detalhes →</span>
+        </div>
+
+        <div class="card-sheila" data-page="recheios-gourmet">
+            <div class="card-icon">⭐</div>
+            <h3>Recheios Gourmet</h3>
+            <p>Sabores exclusivos (consulte adicional).</p>
+            <span class="card-badge">Clique para detalhes →</span>
+        </div>
+
+        <div class="card-sheila" data-page="docinhos">
+            <div class="card-icon">🍬</div>
+            <h3>Docinhos Tradicionais</h3>
+            <p>R$ 120,00. Mínimo 50 unid. por sabor.</p>
+            <span class="card-badge">Clique para detalhes →</span>
+        </div>
+    </div>
+
+    <!-- Botão Peça aqui -->
+    <div class="whatsapp-footer">
+        <a href="https://wa.me/5522999618946?text=Olá%20Sheila!%20Gostaria%20de%20fazer%20um%20pedido" target="_blank" class="btn-whatsapp-footer">
+            📱 Peça aqui pelo WhatsApp
+        </a>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>© 2026 Sheila Bolos – Bolos artesanais com amor e sabor</p>
+    <p style="margin-top: 6px;">Sinal de 50% – restante na entrega | Topo da festa responsabilidade do cliente</p>
+</footer>
+
+<script>
+    // Função para carregar a página do card específico com cores confortáveis
+    function loadCardPage(pageId) {
+        const pages = {
+            'valores-bolos': `
+                <!DOCTYPE html>
+                <html lang="pt-BR">
+                <head>
+                    <meta charset="UTF-8">
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                    <title>Sheila Bolos | Valores Bolos 2026</title>
+                    <link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ22F496j5l3kR3S3oWS_1MkUMg-27o6dv30g&s">
+                    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+                    <style>
+                        * { margin:0; padding:0; box-sizing:border-box; }
+                        body {
+                            font-family: 'Poppins', sans-serif;
+                            background: #F5EFE6;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            min-height: 100vh;
+                            padding: 40px 20px;
+                        }
+                        .card-page {
+                            max-width: 900px;
+                            width: 100%;
+                            margin: 0 auto;
+                        }
+                        .card-container {
+                            background: #FFFFFF;
+                            border-radius: 56px;
+                            padding: 48px 40px;
+                            box-shadow: 0 20px 35px rgba(90, 60, 40, 0.08);
+                            border: 1px solid #EEDCCE;
+                        }
+                        h1 {
+                            font-family: 'Playfair Display', serif;
+                            font-size: 2.2rem;
+                            color: #8B5E48;
+                            margin-bottom: 28px;
+                            border-left: 5px solid #D49C7A;
+                            padding-left: 22px;
+                            font-weight: 700;
+                        }
+                        .price-table {
+                            width: 100%;
+                            border-collapse: collapse;
+                            margin: 20px 0;
+                        }
+                        .price-table th, .price-table td {
+                            padding: 14px 16px;
+                            border-bottom: 1px solid #EEDCCE;
+                            text-align: left;
+                            font-family: 'Poppins', sans-serif;
+                        }
+                        .price-table th {
+                            background: #F8F1EA;
+                            font-weight: 700;
+                            color: #8B5E48;
+                        }
+                        .price-highlight {
+                            font-weight: 800;
+                            color: #C27E5C;
+                            font-size: 1.2rem;
+                        }
+                        .sinal-note {
+                            background: #F8F1EA;
+                            border-radius: 28px;
+                            padding: 14px 20px;
+                            margin-top: 24px;
+                            font-weight: 500;
+                            text-align: center;
+                            font-family: 'Poppins', sans-serif;
+                            color: #7A6252;
+                        }
+                        .btn-back {
+                            display: inline-flex;
+                            align-items: center;
+                            gap: 8px;
+                            background: #B47C5E;
+                            color: white;
+                            padding: 12px 28px;
+                            border-radius: 44px;
+                            text-decoration: none;
+                            font-weight: 600;
+                            margin-top: 32px;
+                            transition: 0.2s;
+                            border: none;
+                            cursor: pointer;
+                            font-size: 1rem;
+                            font-family: 'Poppins', sans-serif;
+                        }
+                        .btn-back:hover {
+                            background: #9A674B;
+                            transform: translateY(-2px);
+                        }
+                        .whats-link {
+                            text-align: center;
+                            margin-top: 30px;
+                        }
+                        .whats-link a {
+                            color: #8FBC8F;
+                            font-weight: 600;
+                            text-decoration: none;
+                            font-family: 'Poppins', sans-serif;
+                        }
+                        .action-buttons {
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            flex-wrap: wrap;
+                            gap: 16px;
+                            margin-top: 30px;
+                        }
+                        @media (max-width:600px){
+                            .card-container{padding: 28px 20px;}
+                            h1{font-size: 1.7rem;}
+                        }
+                    </style>
+                </head>
+                <body>
+                    <div class="card-page">
+                        <div class="card-container">
+                            <h1>Valores Bolos 2026</h1>
+                            <table class="price-table">
+                                <thead><tr><th>Quantidade de Fatias</th><th>Preço</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>20 a 25 fatias</strong></td><td class="price-highlight">R$ 130,00</td></tr>
+                                    <tr><td><strong>30 a 35 fatias</strong></td><td class="price-highlight">R$ 160,00</td></tr>
+                                    <tr><td><strong>40 a 45 fatias</strong></td><td class="price-highlight">R$ 200,00</td></tr>
+                                    <tr><td><strong>50 a 55 fatias</strong></td><td class="price-highlight">R$ 250,00</td></tr>
+                                </tbody>
+                            </table>
+                            <div class="sinal-note">
+                                SINAL DE 50% – RESTANTE NA ENTREGA. Topo da festa: responsabilidade do cliente.
+                            </div>
+                            <div class="action-buttons">
+                                <button class="btn-back" onclick="window.location.href=window.location.origin + window.location.pathname">← Voltar à Página Inicial</button>
+                                <div class="whats-link"><a href="https://wa.me/5522999618946" target="_blank">📱 Encomendar via WhatsApp</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </body>
+                </html>
+            `,
+            'massa-cobertura': `
+                <!DOCTYPE html>
+                <html lang="pt-BR">
+                <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Sheila Bolos | Massa e Cobertura</title><link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ22F496j5l3kR3S3oWS_1MkUMg-27o6dv30g&s"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box;}body{font-family:'Poppins',sans-serif;background:#F5EFE6;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:40px 20px;}.card-page{max-width:800px;width:100%;}.card-container{background:#FFFFFF;border-radius:56px;padding:48px 40px;box-shadow:0 20px 35px rgba(90,60,40,0.08);border:1px solid #EEDCCE;}h1{font-family:'Playfair Display',serif;font-size:2rem;color:#8B5E48;margin-bottom:28px;border-left:5px solid #D49C7A;padding-left:22px;}.mass-grid{display:flex;flex-wrap:wrap;gap:25px;justify-content:center;margin:30px 0;}.mass-item{background:#F8F1EA;border-radius:32px;padding:28px;text-align:center;flex:1;min-width:150px;font-weight:600;font-size:1.1rem;color:#7A6252;}.btn-back{background:#B47C5E;color:white;padding:12px 28px;border-radius:44px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:8px;margin-top:30px;border:none;cursor:pointer;font-family:'Poppins',sans-serif;}.btn-back:hover{background:#9A674B;}.whats-link{text-align:center;margin-top:20px;}a{color:#8FBC8F;font-weight:600;text-decoration:none;}.action-buttons{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-top:30px;}</style></head><body><div class="card-page"><div class="card-container"><h1>Massa e Cobertura</h1><div class="mass-grid"><div class="mass-item">Massa Branca</div><div class="mass-item">Massa Chocolate</div><div class="mass-item">Cobertura Chantininho</div></div><p style="text-align:center; font-weight:500; color:#7A6252;">* 2 sabores de recheio incluídos no valor do bolo (escolha 2 sabores)</p><div class="action-buttons"><button class="btn-back" onclick="window.location.href=window.location.origin + window.location.pathname">← Voltar à Página Inicial</button><div class="whats-link"><a href="https://wa.me/5522999618946" target="_blank">📱 Fazer pedido</a></div></div></div></div></body></html>
+            `,
+            'recheios-tradicionais': `
+                <!DOCTYPE html>
+                <html><head><meta charset="UTF-8"><title>Sheila Bolos | Recheios Tradicionais</title><link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ22F496j5l3kR3S3oWS_1MkUMg-27o6dv30g&s"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box;}body{font-family:'Poppins',sans-serif;background:#F5EFE6;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:40px 20px;}.card-page{max-width:1000px;width:100%;}.card-container{background:#FFFFFF;border-radius:56px;padding:48px 40px;box-shadow:0 20px 35px rgba(90,60,40,0.08);border:1px solid #EEDCCE;}h1{font-family:'Playfair Display',serif;font-size:2rem;color:#8B5E48;margin-bottom:28px;border-left:5px solid #D49C7A;padding-left:22px;}.grid-sabores{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;margin:28px 0;}.flavor-card{background:#F8F1EA;border-radius:32px;padding:22px 12px;text-align:center;border:1px solid #EEDCCE;}.flavor-card h4{font-size:1.3rem;margin-bottom:6px;font-weight:700;font-family:'Playfair Display',serif;color:#8B5E48;}.btn-back{background:#B47C5E;color:white;padding:12px 28px;border-radius:44px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:8px;margin-top:30px;border:none;cursor:pointer;font-family:'Poppins',sans-serif;}.whats-link{text-align:center;margin-top:20px;}a{color:#8FBC8F;text-decoration:none;font-weight:600;}.action-buttons{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-top:30px;}</style></head><body><div class="card-page"><div class="card-container"><h1>Recheios Tradicionais (sem adicional)</h1><div class="grid-sabores"><div class="flavor-card"><h4>Ninho</h4></div><div class="flavor-card"><h4>Doce de Leite</h4></div><div class="flavor-card"><h4>Chocolate</h4></div><div class="flavor-card"><h4>Beijinho</h4></div><div class="flavor-card"><h4>Amendoim</h4></div><div class="flavor-card"><h4>Brigadeiro Branco</h4></div></div><div class="action-buttons"><button class="btn-back" onclick="window.location.href=window.location.origin + window.location.pathname">← Voltar à Página Inicial</button><div class="whats-link"><a href="https://wa.me/5522999618946" target="_blank">📱 Encomendar</a></div></div></div></div></body></html>
+            `,
+            'recheios-gourmet': `
+                <!DOCTYPE html>
+                <html><head><meta charset="UTF-8"><title>Sheila Bolos | Recheios Gourmet</title><link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ22F496j5l3kR3S3oWS_1MkUMg-27o6dv30g&s"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box;}body{font-family:'Poppins',sans-serif;background:#F5EFE6;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:40px 20px;}.card-page{max-width:900px;width:100%;}.card-container{background:#FFFFFF;border-radius:56px;padding:48px 40px;border:1px solid #EEDCCE;box-shadow:0 20px 35px rgba(90,60,40,0.08);}.premium-tags{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:32px 0;}.premium-badge{background:#F8F1EA;border-radius:60px;padding:10px 26px;font-weight:600;color:#A57256;font-family:'Poppins',sans-serif;}.adicional-info{background:#F8F1EA;border-radius:32px;padding:16px;text-align:center;margin:20px 0;font-weight:500;color:#7A6252;}.btn-back{background:#B47C5E;color:white;padding:12px 28px;border-radius:44px;display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;margin-top:20px;font-family:'Poppins',sans-serif;font-weight:600;}.whats-link{text-align:center;margin-top:20px;}h1{font-family:'Playfair Display',serif;color:#8B5E48;border-left:5px solid #D49C7A;padding-left:22px;margin-bottom:28px;}.action-buttons{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-top:30px;}a{color:#8FBC8F;font-weight:600;text-decoration:none;}</style></head><body><div class="card-page"><div class="card-container"><h1>Recheios Gourmet (consulte adicional)</h1><div class="premium-tags"><span class="premium-badge">Brigadeiro de nozes</span><span class="premium-badge">Brigadeiro de ovomaltine</span><span class="premium-badge">Brigadeiro com morango</span><span class="premium-badge">Ninho com morango</span><span class="premium-badge">Coco com ameixa</span><span class="premium-badge">Coco com abacaxi</span><span class="premium-badge">Doce de leite com ameixa</span><span class="premium-badge">Brigadeiro de maracujá</span></div><div class="adicional-info">Recheios especiais possuem valor adicional – entre em contato para saber mais.</div><div class="action-buttons"><button class="btn-back" onclick="window.location.href=window.location.origin + window.location.pathname">← Voltar à Página Inicial</button><div class="whats-link"><a href="https://wa.me/5522999618946" target="_blank">📱 Consultar valores</a></div></div></div></div></body></html>
+            `,
+            'docinhos': `
+                <!DOCTYPE html>
+                <html><head><meta charset="UTF-8"><title>Sheila Bolos | Docinhos Tradicionais</title><link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ22F496j5l3kR3S3oWS_1MkUMg-27o6dv30g&s"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box;}body{font-family:'Poppins',sans-serif;background:#F5EFE6;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:40px 20px;}.card-page{max-width:800px;width:100%;}.card-container{background:#FFFFFF;border-radius:56px;padding:48px 40px;text-align:center;border:1px solid #EEDCCE;box-shadow:0 20px 35px rgba(90,60,40,0.08);}.price-big{font-size:2.5rem;font-weight:800;color:#C27E5C;margin:16px 0;font-family:'Playfair Display',serif;}.doces-list{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin:30px 0;}.doce-tag{background:#F8F1EA;border-radius:100px;padding:10px 28px;font-weight:600;color:#7A6252;}.btn-back{background:#B47C5E;color:white;padding:12px 28px;border-radius:44px;display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;margin-top:20px;font-family:'Poppins',sans-serif;font-weight:600;}.whats-link{margin-top:20px;}h1{font-family:'Playfair Display',serif;color:#8B5E48;margin-bottom:16px;}.action-buttons{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-top:30px;}a{color:#8FBC8F;font-weight:600;text-decoration:none;}</style></head><body><div class="card-page"><div class="card-container"><h1>Docinhos Tradicionais</h1><div class="price-big">R$ 120,00</div><p><strong>Pedido mínimo: 50 unidades por sabor</strong></p><div class="doces-list"><span class="doce-tag">Brigadeiro</span><span class="doce-tag">Beijinho</span><span class="doce-tag">Ninho</span><span class="doce-tag">Casadinho</span><span class="doce-tag">Amendoim</span><span class="doce-tag">Olho de Sogra</span></div><p style="margin-top:8px;">Docinhos frescos e tradicionais para sua festa.</p><div class="action-buttons"><button class="btn-back" onclick="window.location.href=window.location.origin + window.location.pathname">← Voltar à Página Inicial</button><div class="whats-link"><a href="https://wa.me/5522999618946" target="_blank">📱 Encomendar</a></div></div></div></div></body></html>
+            `
+        };
+
+        if (pages[pageId]) {
+            document.open();
+            document.write(pages[pageId]);
+            document.close();
+        } else {
+            console.error('Página não encontrada');
+        }
+    }
+
+    const cardLinks = document.querySelectorAll('.card-sheila');
+
+    function handleNavigation(e) {
+        e.preventDefault();
+        const pageId = this.getAttribute('data-page');
+        if (pageId) {
+            loadCardPage(pageId);
+        }
+    }
+
+    cardLinks.forEach(card => {
+        card.addEventListener('click', handleNavigation);
+    });
+</script>
+</body>
+</html>
